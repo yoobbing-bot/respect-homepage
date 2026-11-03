@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://respectsports.co.kr/sitemap.xml
+Sitemap: https://finalcheongju.co.kr/sitemap.xml
