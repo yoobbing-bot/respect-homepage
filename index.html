@@ -274,6 +274,18 @@ section.blk.lz::before{animation:lzLine 6s cubic-bezier(.6,0,.2,1) infinite}
 }
 @keyframes ring{0%,8%,100%{transform:rotate(0)}2%{transform:rotate(-14deg)}4%{transform:rotate(12deg)}6%{transform:rotate(-8deg)}}
 @keyframes callSweep{0%{left:-30%}18%,100%{left:120%}}
+
+.coach .ph b small{font-size:.32em;letter-spacing:.08em;margin-left:6px;color:var(--red-txt);vertical-align:top}
+
+/* ===== 강사진 4인: 세로 카드 (PC 4열 / 태블릿 2열 / 폰 1열) ===== */
+.coaches{grid-template-columns:repeat(4,1fr)}
+.coach{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start}
+.coach .cbody{align-self:start;padding:22px 22px 22px}
+.coach .ph{aspect-ratio:auto;height:170px}
+.coach .ph b{font-size:64px;white-space:nowrap}
+.coach h3{font-size:26px}
+@media(max-width:1100px){.coaches{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.coaches{grid-template-columns:1fr}.coach .ph{height:140px}}
 </style>
 </head>
 <body>
@@ -391,7 +403,25 @@ section.blk.lz::before{animation:lzLine 6s cubic-bezier(.6,0,.2,1) infinite}
             <span class="role">부원장 · 수업 총괄</span>
             <h3>박경민</h3>
             <p class="msg">모든 반의 훈련 계획과 수업 진행을 총괄합니다. 종목별 기록 변화를 매주 확인하고, 학생마다 훈련 순서와 강도를 맞춰 조정합니다.</p>
-            <ul class="cv"><li>서원대학교 헬스케어학과</li></ul>
+            <ul class="cv"><li>서원대학교 헬스케어운동학과 전공</li></ul>
+          </div>
+        </article>
+        <article class="coach">
+          <div class="ph" aria-hidden="true"><b>CHOI<small>JG</small></b></div>
+          <div class="cbody">
+            <span class="role">수석코치 · 실기 지도</span>
+            <h3>최진규</h3>
+            <p class="msg">훈련장에서 학생들과 가장 가까이 있는 코치입니다. 종목별 자세와 기록을 매 수업 직접 체크하며 실기 완성도를 끌어올립니다.</p>
+            <ul class="cv"><li>충북고등학교 졸업</li><li>서원대학교 헬스케어운동학과 전공</li></ul>
+          </div>
+        </article>
+        <article class="coach">
+          <div class="ph" aria-hidden="true"><b>CHOI<small>HJ</small></b></div>
+          <div class="cbody">
+            <span class="role">코치 · 여학생 실기 전담</span>
+            <h3>최희주</h3>
+            <p class="msg">여학생 실기 기준에 맞춘 종목별 훈련을 직접 지도합니다. 같은 길을 먼저 걸어 본 여자 코치로서 기록이 오르는 과정부터 컨디션·생활 관리까지 세심하게 챙기고, 학생과 학부모님 모두 편하게 이야기할 수 있는 코치가 되겠습니다.</p>
+            <ul class="cv"><li>산남고등학교 졸업</li><li>고려대학교 국제스포츠학부</li></ul>
           </div>
         </article>
       </div>
