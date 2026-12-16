@@ -330,6 +330,33 @@ section.blk.lz::before{animation:lzLine 6s cubic-bezier(.6,0,.2,1) infinite}
 .days{gap:4px}.days i{padding:8px 0;font-size:13px}.days.note{font-size:13px}
 .sch-notes{margin-top:14px;font-size:13px;gap:4px}}
 @media(max-width:390px){.sch-hours div{padding:11px 10px;min-width:0}.sch-hours b{font-size:19px}}
+
+/* result 2027 */
+.r-sum{display:grid;grid-template-columns:auto auto auto 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:20px}
+.r-sum>div{background:var(--ink);padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.r-sum b{font-family:var(--f-disp);font-weight:900;font-size:64px;line-height:.9;color:var(--white)}
+.r-sum>div>span{font-size:14px;color:var(--mute);font-weight:700;margin-top:6px}
+.r-sum .r-top{flex-direction:row;align-items:center;gap:18px;justify-content:flex-start}
+.r-k{font-family:var(--f-disp);font-weight:900;letter-spacing:.18em;font-size:14px;color:#fff;background:var(--red);padding:6px 20px 6px 12px;clip-path:var(--cut)}
+.r-top p{margin:0;color:var(--white);font-weight:700;font-size:17px;line-height:1.5}
+.r-top em{font-style:normal;color:var(--red-txt)}
+.r-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.r-card{background:var(--ink-2);position:relative;overflow:hidden;min-width:0;padding:18px 16px 16px;border-top:3px solid var(--red);display:flex;flex-direction:column}
+.r-card:before{content:"";position:absolute;right:-30px;bottom:18px;width:120px;height:6px;background:var(--red);opacity:.35;transform:rotate(-12deg)}
+.r-card h3{margin:0;font-family:var(--f-ko);font-weight:400;font-size:26px;line-height:1.1;color:var(--white)}
+.r-dept{margin:6px 0 0;font-size:14px;font-weight:700;color:var(--red-txt);word-break:keep-all;line-height:1.35;min-height:2.7em}
+.r-pass{margin:10px 0 0;font-family:var(--f-ko);font-size:20px;color:var(--white);opacity:.9}
+.r-who{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:baseline}
+.r-who b{color:var(--white);font-size:15px}
+.r-badge{position:absolute;top:0;right:0;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:4px 8px}
+.r-more{margin:18px 0 0;font-size:14px;color:var(--mute)}
+.r-more a{color:var(--white)}
+@media(max-width:1100px){.r-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){
+.r-sum{grid-template-columns:1fr 1fr 1fr}.r-sum>div{padding:14px 16px}.r-sum b{font-size:44px}.r-sum .r-top{grid-column:1/-1;gap:12px}.r-top p{font-size:14px}
+.r-grid{grid-template-columns:repeat(3,1fr);gap:6px}
+.r-card{padding:12px 9px 10px}.r-card:before{display:none}.r-card h3{font-size:17px;letter-spacing:-.02em}.r-dept{font-size:11px;margin-top:4px}.r-pass{display:none}.r-who{margin-top:6px;padding-top:6px;font-size:10.5px;flex-direction:column;gap:1px}.r-who b{font-size:13px}.r-badge{font-size:9px;padding:3px 5px}.r-card h3{margin-top:10px}
+#result .head p{display:none}#result .head{margin-bottom:24px}}
 </style>
 </head>
 <body>
@@ -353,13 +380,13 @@ section.blk.lz::before{animation:lzLine 6s cubic-bezier(.6,0,.2,1) infinite}
         <p class="lead">파이널 체대입시 청주 캠퍼스. 실기 기록 관리부터 대학별 전형 분석, 원서 컨설팅까지 청주에서 한 번에 준비합니다.</p>
         <div class="btns">
           <a class="btn primary" href="tel:0432881128">전화 상담 043-288-1128</a>
-          <a class="btn ghost" href="#program">프로그램 보기</a>
+          <a class="btn kakao" href="http://pf.kakao.com/_xcSWvX/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5C6.75 3.5 2.5 6.86 2.5 11c0 2.64 1.74 4.96 4.36 6.3l-.92 3.4a.4.4 0 0 0 .6.44l4.02-2.66c.47.05.95.08 1.44.08 5.25 0 9.5-3.36 9.5-7.5S17.25 3.5 12 3.5z" fill="currentColor"/></svg>카톡 무료 체험 신청</a>
         </div>
       </div>
       <div class="board" aria-label="청주 캠퍼스 한눈에">
         <div><b>10<small>년차</small></b><span>2027년 기준 청주 운영</span></div>
         <div><b>42<small>캠퍼스</small></b><span>전국 파이널 캠퍼스 네트워크</span></div>
-        <div><b>27<small>학년도</small></b><span>합격자 2027년 2월 발표</span></div>
+        <div><b>13<small>합격</small></b><span>2027 수시 최초합격</span></div>
         <div><b>1:1</b><span>원서·전형 개별 컨설팅</span></div>
       </div>
     </div>
@@ -435,11 +462,28 @@ section.blk.lz::before{animation:lzLine 6s cubic-bezier(.6,0,.2,1) infinite}
 
   <section class="blk" id="result">
     <div class="wrap">
-      <div class="head"><div><span class="eyebrow">RESULT</span><h2>합격 실적</h2></div><p>매년 합격자 발표가 끝나면 청주 캠퍼스 실적을 업데이트합니다.</p></div>
-      <div class="result">
-        <div><span class="label">NEXT RESULT</span><div class="year"><i>20</i>27</div><p>27학년도 합격자 명단은 2027년 2월 발표 이후 이곳에 공개합니다.</p></div>
-        <div class="pending"><span class="chip">발표 예정</span><p>지난 시즌 합격 사례와 훈련 기록은 청주 캠퍼스 인스타그램에서 보실 수 있습니다.</p><a class="btn ghost" style="align-self:flex-start" href="https://www.instagram.com/final_cheongju/" target="_blank" rel="noopener">인스타그램 @final_cheongju</a></div>
+      <div class="head"><div><span class="eyebrow">RESULT</span><h2>2027 수시 합격 실적</h2></div><p>발표가 나올 때마다 청주 캠퍼스 합격 소식을 업데이트합니다.</p></div>
+      <div class="r-sum">
+        <div><b>13</b><span>최초합격</span></div>
+        <div><b>10</b><span>대학</span></div>
+        <div><b>8</b><span>실기 올만점</span></div>
+        <div class="r-top"><span class="r-k">TOP</span><p>가천대 체육학과 · 단국대 생활체육학과<br>동시 합격 <em>실기 올만점</em></p></div>
       </div>
+      <div class="r-grid" id="rGrid">
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>가천대</h3><p class="r-dept">체육학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>안○은</b><span>충북체육고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>단국대</h3><p class="r-dept">생활체육학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>안○은</b><span>충북체육고</span></p></article>
+        <article class="r-card"><h3>상명대</h3><p class="r-dept">스포츠융합학부</p><p class="r-pass">최초합격</p><p class="r-who"><b>한○재</b><span>운호고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>국립경국대</h3><p class="r-dept">체육학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>남○민</b><span>충북고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>남서울대</h3><p class="r-dept">스포츠비즈니스학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>이○석</b><span>충북고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>우석대</h3><p class="r-dept">체육학과(교직)</p><p class="r-pass">최초합격</p><p class="r-who"><b>채○진</b><span>충북고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>대전대</h3><p class="r-dept">스포츠과학부</p><p class="r-pass">최초합격</p><p class="r-who"><b>변○예</b><span>중앙여고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>목원대</h3><p class="r-dept">스포츠건강관리학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>이○준</b><span>충북고</span></p></article>
+        <article class="r-card"><h3>극동대</h3><p class="r-dept">스포츠재활학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>박○빈</b><span>상당고</span></p></article>
+        <article class="r-card"><h3>서원대</h3><p class="r-dept">헬스케어운동학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>한○민</b><span>충북체육고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>서원대</h3><p class="r-dept">헬스케어운동학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>최○빈</b><span>운호고</span></p></article>
+        <article class="r-card star"><span class="r-badge">실기 올만점</span><h3>서원대</h3><p class="r-dept">헬스케어운동학과</p><p class="r-pass">최초합격</p><p class="r-who"><b>최○우</b><span>서원고</span></p></article>
+      </div>
+      <p class="r-more">합격 발표는 계속 진행 중입니다 · 실시간 소식은 <a href="http://pf.kakao.com/_xcSWvX" target="_blank" rel="noopener">카카오톡 채널</a>과 <a href="https://www.instagram.com/final_cheongju/" target="_blank" rel="noopener">인스타그램 @final_cheongju</a></p>
     </div>
   </section>
 
